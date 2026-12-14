@@ -31,3 +31,5 @@ Open [SKILL.md](SKILL.md) to read the instructions. To install it in a project t
 mkdir -p .agents/skills
 git clone https://github.com/jeremysball/mapping-design-space.git .agents/skills/mapping-design-space
 ```
+
+[MIT license](LICENSE.md)
